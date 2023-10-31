@@ -38,7 +38,7 @@ Harnessing the Power of Intrusion Detection Systems in Network Security with Sec
 
 **Why Every Network Needs an IDS**
 
-Intrusion Detection Systems are essential for any network, regardless of size or field, due to the linked nature of networks and the increasing sophistication of cyber attacks. 
+[Intrusion Detection Systems](https://secgen.com/intrusion-detection-system) are essential for any network, regardless of size or field, due to the linked nature of networks and the increasing sophistication of cyber attacks. 
 
 These systems are the first line of defense, constantly monitoring and scanning network traffic for signs of intrusion. IDS not only strengthens an organization's security posture but also protects against monetary losses and reputation damage by proactively countering such attacks.
 
